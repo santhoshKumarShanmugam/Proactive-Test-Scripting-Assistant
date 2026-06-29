@@ -1,0 +1,12 @@
+pandas
+fsspec
+openpyxl
+langchain_huggingface
+sentence-transformers
+langchain_community
+faiss-cpu
+streamlit
+streamlit-navigation-bar
+langchain
+langchain_community
+faiss-cpu

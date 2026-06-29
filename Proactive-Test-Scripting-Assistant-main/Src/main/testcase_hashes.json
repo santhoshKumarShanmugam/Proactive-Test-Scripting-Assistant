@@ -1,0 +1,2947 @@
+{
+  "c493f2ecac33ac08e12e2b884320c03a": {
+    "title": "Python Scripts - Sanity Testing - Migrate Plugins from TFCS to GitHub",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142933"
+  },
+  "1f5b46dff234b59d51b8a4cf77fc031a": {
+    "title": "Python Scripts - Sanity Testing - Check SHM Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142934"
+  },
+  "61a73f81389a1c4399ef27ce35266c7f": {
+    "title": "Python Scripts - Sanity Testing - Check EM Corrosion Processing after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142935"
+  },
+  "2606a0e75fa8633c49fc3dec8475444c": {
+    "title": "Python Scripts - Sanity Testing - Check Capillary Pressure after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142936"
+  },
+  "1a84d0ba4f431b5717639c0ca9144cf0": {
+    "title": "Python Scripts - Sanity Testing - Check Enhanced Vertical Resolution after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142937"
+  },
+  "4454fd3d1411fbb833719ff08d10f369": {
+    "title": "Python Scripts - Sanity Testing - Check Dykstra Parsons after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142938"
+  },
+  "fe2afe62e60f4d81423f8dc28bde8692": {
+    "title": "Python Scripts - Sanity Testing - Check Squaring/Blocking after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142939"
+  },
+  "42e617b86512f75d2f3dbbc5f4bf05b9": {
+    "title": "Python Scripts - Sanity Testing - Check Fluid Contact Processing after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142940"
+  },
+  "49d2f840f5a9efa99b3536516ec1e6da": {
+    "title": "Python Scripts - Sanity Testing - Check GEOPHY after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142941"
+  },
+  "5bcd7c3905232afee29cc35255899221": {
+    "title": "Python Scripts - Sanity Testing - Check TECHCORE after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142942"
+  },
+  "f3191e258b5fb6298ef0936bba42d523": {
+    "title": "Python Scripts - Sanity Testing - Check TECHDATA after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142943"
+  },
+  "2d98a714d1b536691672597f8f2cac11": {
+    "title": "Python Scripts - Sanity Testing - Check QUANTI after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142944"
+  },
+  "bd2af948d8d8cca544f942b72e646994": {
+    "title": "Python Scripts - Sanity Testing - Check Data Usage logs after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "142960"
+  },
+  "54fbea00b6902d6842588a7e1278c3af": {
+    "title": "MFL - Functional Testing - Availability of MFL under Python Script in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143016"
+  },
+  "1c02e09cada0e9df6b2eff5f1a4ee63c": {
+    "title": "MFL - Functional Testing - Availability of sub modules \"MFL Preparation\" and \"MFL Processing\" under MFL",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143017"
+  },
+  "b5d6c226b209e497cf9630b0748d9ae8": {
+    "title": "MFL - Functional Testing - Launch sub module \"MFL Preparation\"",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143018"
+  },
+  "6e26fc08713a63f6a48bd81ace5ae644": {
+    "title": "MFL - Functional Testing - Launch sub module \"MFL Processing\"",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143019"
+  },
+  "745539722228eb1009362d1e3cd50fff": {
+    "title": "MFL - Functional Testing - Save the Standard Outputs from MFL Preparation and validate the curves in dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143025"
+  },
+  "a802a8f1c0ed8de706cb87acb2d85627": {
+    "title": "Verify user login with valid credentials.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163504"
+  },
+  "79ba4674bcb0c1d54fdbcb0f60f2f350": {
+    "title": "Ensure login works with correct username and password.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163505"
+  },
+  "de19c41d097f748317d2694e44dd5bf5": {
+    "title": "Verify admin login with invalid credentials shows error message.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163506"
+  },
+  "16947cfd625da39a904d29e90e17f0d8": {
+    "title": "Verify password reset via email link.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163507"
+  },
+  "ca6c870a0a99fdf87565ac92af4b6776": {
+    "title": "Validate data sync between WMM and DMA after job completion.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163508"
+  },
+  "46b7838a689b676ad1bfee4ad290814a": {
+    "title": "Verify data alignment between Shell's upstream and downstream systems.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163509"
+  },
+  "2d15ad74f9974e432f9208fca144ea61": {
+    "title": "MFL - Functional Testing - Assignment of Families and Units for Curves",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143241"
+  },
+  "c06cb39bbb04cb481a5c4c7bbaaf45b9": {
+    "title": "MFL - Functional Testing - Main Family, Unit and Dataset name appear in Property tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143254"
+  },
+  "7708af350e1bd593e881e1cbd5b0b5e2": {
+    "title": "MFL - Functional Testing - Run MFL Processing and save the output under MFL in datasets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143255"
+  },
+  "d41ed239c59a54e1cbd788fea250fb89": {
+    "title": "MFL - Functional Testing - Progress bar to show progress",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143273"
+  },
+  "00deaa06caed5ea1589aed3b6066dcf1": {
+    "title": "MFL - Functional Testing - Restrict Choice of Tool to \"Weatherford FluxView\" under MFL_Tool",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143322"
+  },
+  "72f543ab5abdd3678f08e116a0615f15": {
+    "title": "MFL - Functional Testing - Visualize the outputs of the preparation workflow",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143325"
+  },
+  "b020b10ff10fd98fe410157fbb33f676": {
+    "title": "MFL - Functional Testing - \"Magnetic Flux Leakage\" family appears for Output Datasets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143516"
+  },
+  "8b604a62bbcc91831d0ef38e4862a503": {
+    "title": "MFL - Functional Testing - \"Magnetic Flux Leakage\" family appears for Datasets even after renaming Input Datasets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143517"
+  },
+  "432a05d3b6fe3d687faf64ce1508b75c": {
+    "title": "MFL - Functional Testing - \"Magnetic Flux Leakage\" family is assigned to newly created variable",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143518"
+  },
+  "e9d1ce8adcd5e48ec104cbbf1a750a6a": {
+    "title": "MFL - Functional Testing - Visualize Tally Zonation by selecting JointCreate",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143532"
+  },
+  "ded628e4704266312e8d3c9230b6540e": {
+    "title": "MFL - Functional Testing - Visualize the outputs of the processing workflow",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143547"
+  },
+  "8697ebe1f665c7a995c9aa80e04c2f85": {
+    "title": "MFL - Functional Testing - Activate Usage Stats for MFL",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143557"
+  },
+  "4a4e26c72a1d077620f32a26efcd6946": {
+    "title": "MFL - Functional Testing - Preparation Scripts to Run with Mandatory Variables",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143750"
+  },
+  "621bcd0059fc56d44fb05451075c0519": {
+    "title": "MFL - Functional Testing - Processing Scripts to Run with Mandatory Variables",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143751"
+  },
+  "23372fd8da79f4fdc9aacf0ca93cc0e9": {
+    "title": "MFL - Functional Testing - Help plugin to appear under MFL plugin",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143795"
+  },
+  "a044b3c34fcc154bfbfeab94f2dc35f7": {
+    "title": "MFL - Functional Testing - Identify Datagaps for MFL Preparation and generate results",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143970"
+  },
+  "0f7c764b050d191cb42d991153d0936d": {
+    "title": "MFL - Functional Testing - Identify Datagaps for MFL Processing and generate results",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "143971"
+  },
+  "8017d586c5f1636ecfc3ba70bad7b47d": {
+    "title": "MFL - Functional Testing - Input data quality check for data gaps scenario in MFL Preparation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144008"
+  },
+  "ce91941a08018b9e29f58a9c9a4c46cb": {
+    "title": "MFL - Functional Testing - Input data quality check for data gaps scenario in MFL Processing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144009"
+  },
+  "18a244aeead63cab5aab5e4ae82195d0": {
+    "title": "PC - Functional Testing - Display Array vs Array Cross Plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144058"
+  },
+  "5c62a569d2aa7f1590d500d0751bb1f5": {
+    "title": "CBL - Sanity Testing - Check SBT Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144038"
+  },
+  "68ce81831d9f496f746af73baa366457": {
+    "title": "CBL - Sanity Testing - Check CAST Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144039"
+  },
+  "79b2b668e1154fbc7c66bc95266e53e6": {
+    "title": "CBL - Sanity Testing - Check USIT Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144041"
+  },
+  "c8ccf6203e5688e2adbe6b462955828a": {
+    "title": "CBL - Sanity Testing - Check IBC Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144042"
+  },
+  "cc7d54746b2fdcb646d6b61f81597129": {
+    "title": "CBL - Sanity Testing - Check CBL-VDL Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144043"
+  },
+  "3cde232ad3088a9fd6a68a08b5888e29": {
+    "title": "CBL - Sanity Testing - Check RCBL Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144044"
+  },
+  "fd02f1af2f26a021d2b0bab67fe7c4a1": {
+    "title": "CBL - Sanity Testing - Check INTEX Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144045"
+  },
+  "3f32c6ff4623295bb34b152249e848ab": {
+    "title": "CBL - Sanity Testing - Check LWD Module after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144046"
+  },
+  "0399a8b5f8600c10dff2fdf7131f2dd7": {
+    "title": "CBL - Sanity Testing - Check Data Usage logs after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144047"
+  },
+  "67605e389ca44da58211ce9151bee9b2": {
+    "title": "PC - Functional Testing - Selection of depth to display data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144326"
+  },
+  "393048637386818462075453bd61fc28": {
+    "title": "PC - Functional Testing - Cross Plot appearing at individual depth",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144327"
+  },
+  "d4ca8f033d4e80dee8b3585006ce0227": {
+    "title": "CBL - Sanity Testing - Check Help Module after Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144303"
+  },
+  "fd137334f2da849b059f4ada91dba405": {
+    "title": "FC - Sanity Testing - Check Data Usage logs after Plugin Migration",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144313"
+  },
+  "e03323a6f9e29e1e75dc79406709d3a8": {
+    "title": "PC - Functional Testing - View Sampling Parameters",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144574"
+  },
+  "b550177fe6b250b7d1e4e3418f94c3f1": {
+    "title": "PC - Functional Testing - Values of Sampling Parameters is Editable",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144575"
+  },
+  "c046cc2069e93a05de4c464c013c2951": {
+    "title": "RECALL - Sanity Testing - Bulk data service URL: drop down available + editable",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144594"
+  },
+  "8f8d16d12c6337fbcae67c5d78e6fe43": {
+    "title": "RECALL - Sanity Testing - Dynamically changing server names updation for RECALL",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144595"
+  },
+  "8fff3a30f45e8bca4f6cc37cb284832f": {
+    "title": "RECALL - Sanity Testing - Launch button of  Techlog Recall search portal within Techlog interface",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144596"
+  },
+  "84682b7a3e8fcbe0fc26d65e9507dd06": {
+    "title": "RECALL - Sanity Testing - Description of Tab upon mouseover (ToolTip)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144597"
+  },
+  "7bf19dc37c4477290f7c00a0d0bc635a": {
+    "title": "RECALL - Sanity Testing - Selection of .csv file and importing in Recall connector",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144598"
+  },
+  "157d96c8bd9fc237998ee8e809347a6a": {
+    "title": "RECALL - Sanity Testing - Help file",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144865"
+  },
+  "227a9d2bbff6244486fef54337ce80b0": {
+    "title": "PC - Functional Testing - Select Closure and Plateau values and save the output",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144977"
+  },
+  "0bdaa08a42d55e66daec626afced2315": {
+    "title": "PC - Functional Testing - Input Data Selection and Display of Pressure and Volume",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144978"
+  },
+  "1505bd97cc34809fdcc04c36217ffd83": {
+    "title": "PC - Functional Testing - Table and Values get reset after Depth Selection",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144992"
+  },
+  "2dd71d532cf376c49ba2f9f88d0e0ba6": {
+    "title": "PC - Functional Testing - Closure and Plateau is displayed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144993"
+  },
+  "7030ee0ac1f91f489c74912dbecbc18e": {
+    "title": "PC - Functional Testing - Solver Calculation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144994"
+  },
+  "026ea914f962ae7e7f1dd21db3416797": {
+    "title": "PC - Functional Testing - Solver Calculation for Imaginary Roots",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144995"
+  },
+  "65315e42b321f63e8d17371df59509f9": {
+    "title": "PC - Functional Testing - Initiate the Correction through Solver Calculation and display output",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144996"
+  },
+  "6cfe99d493b649558540681e7ab48c92": {
+    "title": "PC - Functional Testing - Minimal number of Points Selection",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144997"
+  },
+  "9f9668b44538dc3a95cdee021bfcee32": {
+    "title": "PC - Functional Testing - Pressure and Volume is saved in the Datasets after Solver Calculation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145001"
+  },
+  "87f6015fd96ec7054e4032ded4f800a8": {
+    "title": "Formation Pressure - Sanity Testing - able to assign fluid type correctly according to Gradient",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145065"
+  },
+  "cf7b38e4f55ca3f7bc98e4f0f0f7d574": {
+    "title": "Formation Pressure - Sanity Testing -  able to calculate linear regression correctly, the same as the one in excel",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145066"
+  },
+  "392e4c25f16401c27fed8fcf7febc5c2": {
+    "title": "Formation Pressure - Sanity Testing - able to calculate density correctly",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145067"
+  },
+  "1a35a85d64df3710a49d50d32bea4756": {
+    "title": "Formation Pressure - Sanity Testing - able to toggle on/off the gradient line displayed on the cross plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145068"
+  },
+  "f88d189aadd880231e6e03a43f14e46b": {
+    "title": "Formation Pressure - Sanity Testing - able to display right-click pop-up menu on the right field",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145069"
+  },
+  "046c4b774aae992d8ae31d192ed80da4": {
+    "title": "Formation Pressure - Sanity Testing - able to load the datasets which meet the requirements",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145070"
+  },
+  "99fd9118ab316899346aa0b7a9649253": {
+    "title": "Formation Pressure - Sanity Testing - able to save constant values as variables in Project Browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145074"
+  },
+  "0474b4d1f868ca9ad2f41c2108a90090": {
+    "title": "Formation Pressure - Sanity Testing - able to delete the corresponding saved gradient dataset when delete the gradient record from the gradient tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145075"
+  },
+  "23e89a6dc9db191098cf3823440afbf9": {
+    "title": "Formation Pressure - Sanity Testing - allow the user to copy and paste the whole gradient table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145076"
+  },
+  "9b842255700c57bd7919a19a5408ac5d": {
+    "title": "Formation Pressure - Sanity Testing - able to copy and paste the gradient datasets when any filter is turned on",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145077"
+  },
+  "65f1c6a86f0ac81228fe188082aa3127": {
+    "title": "Formation Pressure - Sanity Testing - able to copy and paste the selected gradient records to excel",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145078"
+  },
+  "7eab3d31e5dfd074eed94bcf9094bf6f": {
+    "title": "Formation Pressure - Sanity Testing - able to add points to the existing gradient",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145079"
+  },
+  "4c946a91a2b37d83627ccb090e864b25": {
+    "title": "Formation Pressure - Sanity Testing - able not to add a point to a gradient which is generated from a different dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145080"
+  },
+  "fd9795b2110d4aed8877213adda6c045": {
+    "title": "Formation Pressure - Sanity Testing - able to generate and display gradient analysis results on Single Run Gradient Analysis panel",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145081"
+  },
+  "331c47ae858dbd547029fbdafc5bfeec": {
+    "title": "Formation Pressure - Sanity Testing - able to display four decimal places on the UI display",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145082"
+  },
+  "823bee08c74f58ab4f550cbb9a63a5bb": {
+    "title": "Formation Pressure - Sanity Testing - Installer: the icon of Single Run Gradient Analysis should be displayed on the panel after installation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145083"
+  },
+  "deee540b0dd760275e8c32604212f564": {
+    "title": "Formation Pressure - Sanity Testing - able to display Measured and expected P10 & P90 values on gradient table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145084"
+  },
+  "d0157d371654176ca07e463270cf51b7": {
+    "title": "Formation Pressure - Sanity Testing - able to display the measured and expected uncertainty info on pressure plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145088"
+  },
+  "86b5309e44dcb321a5f2d67a610c2b2e": {
+    "title": "Formation Pressure - Sanity Testing - able to draw excess plot with measured and expected uncertainty curves",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145089"
+  },
+  "f7907db9f053b74923c0f7c14b06a687": {
+    "title": "Formation Pressure - Sanity Testing - excess pressure plot should display the last selected gradient when no gradient is selected",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145090"
+  },
+  "dc680f8c2b784b94a9efa718f58e4376": {
+    "title": "Formation Pressure - Sanity Testing - excess pressure plot should display the correct updated info",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145091"
+  },
+  "3b4a435d0f06466d8bf3dfcfad842b04": {
+    "title": "Formation Pressure - Sanity Testing - able to display the excess plot correctly based on Toggle on/off the gradient",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145092"
+  },
+  "a18b4dd4d84cc912b713791612460a4a": {
+    "title": "Formation Pressure - Sanity Testing - able to display empty on excess pressure plot when the gradient is deleted",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145093"
+  },
+  "bf04ed18dcdccda431f023b1265848cc": {
+    "title": "Formation Pressure - Sanity Testing - able to display empty on excess pressure plot when the relative dataset is unchecked",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145094"
+  },
+  "7dc069d599adbbbfa61cb2b1bd048f8a": {
+    "title": "Formation Pressure - Sanity Testing - able to update excess plot when the gradient is re-calculated.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145095"
+  },
+  "6810fa90d67a0b9a3c7eee157deddd3b": {
+    "title": "Formation Pressure - Sanity Testing - pressure plot and excess pressure plot should display empty when uncheck the dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145096"
+  },
+  "aa3bb7669545b6955e94305b90af9777": {
+    "title": "Formation Pressure - Sanity Testing - able to continue display pressure plot and excess plot when check or uncheck other datasets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145097"
+  },
+  "c370d6fa87a4398dd1c1b4ae0648847c": {
+    "title": "Formation Pressure - Sanity Testing - able to display the gradient line on top of points after uncheck and re-check the datasets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145098"
+  },
+  "ddda80706c1a009524cca96f949cd65e": {
+    "title": "Formation Pressure - Sanity Testing - able to have a UI to display Fluid Level Info",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145099"
+  },
+  "ae3b2fb643ffa924f0a1976ffd7c013c": {
+    "title": "Formation Pressure - Sanity Testing - able to delete fluid level records",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145100"
+  },
+  "dc2405c5e5862d0b12bfaed024fc9c11": {
+    "title": "Formation Pressure - Sanity Testing - able to extend the gradient lines to the intersection point when generating Fluid level",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145101"
+  },
+  "cbf3a6cee226902f249c22e556e4c1a6": {
+    "title": "Formation Pressure - Sanity Testing - able to display blank in the gradient table when using two points to generate gradient",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145102"
+  },
+  "efa5b2d60c583821705f41eb2d35a013": {
+    "title": "Formation Pressure - Sanity Testing - able to handle it properly when generating fluid level from two-point gradient",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145103"
+  },
+  "97772205a95c34816cdf7f551061fe10": {
+    "title": "Formation Pressure - Sanity Testing - able to generate fluid level from two gradients manually",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145104"
+  },
+  "a37151b900b02d10f6ba6b5e3e3b39af": {
+    "title": "Formation Pressure - Sanity Testing - able to generate fluid level from two gradients manually when using ctrl to select.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145105"
+  },
+  "3fc2e30b8eafdfef41c07a37fb5d45a8": {
+    "title": "Permeability - Sanity Testing - Avg  method - Arithmetic; Regression type- Power",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145175"
+  },
+  "ee6eff5c1d3756598935e77f4d6f3d37": {
+    "title": "PNL - Sanity Testing - Availability of PNL under Shell Modules in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145214"
+  },
+  "50f71169f73a7eec28b531ec96b042b0": {
+    "title": "PNL - Sanity Testing - Launch PNL with Mandatory Variables",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145215"
+  },
+  "bc2366a0aff4a55ea2f90137321a84c2": {
+    "title": "PNL - Sanity Testing - Check for naming convention",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145216"
+  },
+  "a479dd0bfb290fd3ddfd030f987fea9b": {
+    "title": "PNL - Sanity Testing - Output datasets getting saved in Project Browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145217"
+  },
+  "89255d44c8344ce4cd7b393b5e9e4752": {
+    "title": "PNL - Sanity Testing - Flush Curve is enabled and log view is displayed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145218"
+  },
+  "773e8eaa902dcf9b55d6fa0315f994f3": {
+    "title": "PASS - Sanity Testing - Launch PASS Module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145250"
+  },
+  "3c13af919ab4ff0b02c91dc20d79a742": {
+    "title": "PASS - Sanity Testing - Validate the Outputs generated by PASS execution",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145251"
+  },
+  "6fe98a219ec1f1c7d7660699990c6817": {
+    "title": "PASS - Sanity Testing - Validate the values getting updated on drag and drop of Pickett Cross Plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145252"
+  },
+  "e57168c91bc5d9a1f6f92ac5f73187e6": {
+    "title": "PASS - Sanity Testing - Usage Status",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145253"
+  },
+  "237c2724ff96ca753d09c5205c1db947": {
+    "title": "PASS - Sanity Testing - Family and Units appear in PASS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145254"
+  },
+  "1524008eb97cce46d96f7a7419fd01a9": {
+    "title": "PASS - Sanity Testing - Help File displays successfully",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145255"
+  },
+  "3f581c0b0d4f8b9a3364739107180992": {
+    "title": "Formation Pressure - Sanity Testing - able to display the correct parameter values in Single Run Gradient Widget",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145085"
+  },
+  "48b6e81394b427cb87db8b1127c4c0a1": {
+    "title": "Formation Pressure - Sanity Testing - able to re-calculate SingleRunGradient after click on apply button",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145086"
+  },
+  "b931b3eec6eefd811924b868e799295a": {
+    "title": "Formation Pressure - Sanity Testing - able to re-calculate SingleRunGradient when add a point to the gradient",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145087"
+  },
+  "449d7d310cc3bacdf5cdbbc9a2abaf5b": {
+    "title": "PC - Functional Testing - Corrected Core Mercury Cummulative Volume (cc)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145174"
+  },
+  "1ce34b38b69762d904ae311183cb519e": {
+    "title": "MFL - Functional Testing - Display of Logview for Multiple datasets/Well's Selection in MFL Preparation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145203"
+  },
+  "fda400f81afbfbf0f7063a5026f49c6f": {
+    "title": "PC - Functional Testing - Save Capillary Mercury Saturation Uncorrected, Corrected",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145394"
+  },
+  "7a3db56e7b94c5eeb439d8aae62dd40a": {
+    "title": "PC - Functional Testing - Capillary Mercury Saturation is visible in Array Editor",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145395"
+  },
+  "2e42215c6937866a9c4b641ba000deb0": {
+    "title": "PC - Functional Testing - Save and Display differential intrusion versus r-radius of pore throats",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145428"
+  },
+  "893b356d077e94fd65417aa988337e65": {
+    "title": "PC - Functional Testing - Differential intrusion versus r-radius of pore throats for Imaginary Values",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145429"
+  },
+  "bc106118fc0e0c7331b88d526edc91fe": {
+    "title": "PC - Functional Testing - License Checker",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145431"
+  },
+  "9199be3e83fb52e4f7a2e13254409ea8": {
+    "title": "PC - Functional Testing - Cross Plot Window is Adjustable/Movable",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145432"
+  },
+  "8aad182d3842d3d3e6b2ab1bd1ddb49a": {
+    "title": "PC - Functional Testing - Calculate Differential Intrusion/LogRadius ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145433"
+  },
+  "fdcdbf21af6bc81ce2bf47b0ae554429": {
+    "title": "PC - Functional Testing - Calculate Differential Intrusion/LogRadius is visible in Array Editor ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145434"
+  },
+  "b2e59effd53abadd557e8bc1b5e1cea1": {
+    "title": "PC - Functional Testing - Check Usage Statistics",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145531"
+  },
+  "b318fb4470ab165212be6f96233ea588": {
+    "title": "PC - Functional Testing - Abbreviate Sample Parameter Names",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145578"
+  },
+  "e40c1de675f9eba3239cd0921a41b094": {
+    "title": "PC - Functional Testing - Preventing  Plugin Installer from uninstalling older version of plugin",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145600"
+  },
+  "6e0a1c14f6bb64588dab7c14979f1bab": {
+    "title": "PC - Functional Testing - Name and Units to display in the Crossplot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145620"
+  },
+  "a03a317bbfb29d987132f6904d1a4081": {
+    "title": "PC- Functional Testing - Calculate, Save and display Sw, Sw_CC vs Pc_cc",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145645"
+  },
+  "136e04b69fb7702552f39f81212daddf": {
+    "title": "PC- Functional Testing - Delete Temporary/Intermediate variables",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145646"
+  },
+  "0a03637743648a625f4276b6b965232b": {
+    "title": "PC- Functional Testing - Delete Duplicate values from Closure and Plateau Table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145647"
+  },
+  "ebeb49123220d50e934370bf815813af": {
+    "title": "PC - Functional Testing - Solver Calculation on single Plot Selection",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145652"
+  },
+  "83a9e25757461ef8b16209c350a0efc9": {
+    "title": "PC - Functional Testing - Load depth dataset from output dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145653"
+  },
+  "950433b150a51e9313d67e36887553f1": {
+    "title": "PC - Functional Testing - Load depth dataset from output dataset if already existing ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145654"
+  },
+  "7ae251e982b91a0b9923ecd72e2e111f": {
+    "title": "PC - Functional Testing - Save the Output Curves in a Group ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145776"
+  },
+  "2a1a28a439ed23bdf5fc7e937e80def4": {
+    "title": "PC - Functional Testing - Legends being visible in Capillary pressure vs water saturation graph ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145779"
+  },
+  "b8fa8ea71af34f027ff89e7a163cda5d": {
+    "title": "PC - Functional Testing - Refresh Button to appear in the Input Data window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145796"
+  },
+  "225dbf67eb82f892b8a4cd25b146aebc": {
+    "title": "PC - Functional Testing - Launch solver calculation for Depth 2",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145873"
+  },
+  "08c802ef82c72d18a153deab024f7376": {
+    "title": "PC - Functional Testing - Launch solver calculation for Depth 3",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145874"
+  },
+  "593e7de693f0e02515ebcce257adf469": {
+    "title": "PC - Functional Testing - Launch solver calculation for Depth 4",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145875"
+  },
+  "5fd716da81a04939e46c98ce26245438": {
+    "title": "PC - Functional Testing - Filter working for Refresh",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146204"
+  },
+  "adb486ffa1d46f26614af7525cdda4fb": {
+    "title": "PC - Functional Testing - Display SHg, SHg_CC vs Pc_CC, Pc",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146205"
+  },
+  "6faf0dae690f8cc596d6f9076ebc0c9e": {
+    "title": "PC - Regression Testing - E2E - Editable_nd_Abbreviation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146265"
+  },
+  "927ec079e9eb07e53f55f82a21e0e173": {
+    "title": "PC - Regression Testing - E2E - InputDataSelection_nd_Display",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146266"
+  },
+  "5ed94978587dbe072a5de9cda608b4ab": {
+    "title": "PC - Regression Testing - E2E - InputDataSelection_nd_Display_Diff_Depth",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146267"
+  },
+  "3dcfe21831e78c67fd9a84f314cada69": {
+    "title": "PC - Regression Testing - E2E - ArrayEditor_Validate_Mercury_Saturation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146268"
+  },
+  "93409f4e911a22c0ace8605d6e096d0b": {
+    "title": "PC - Regression Testing - E2E - Refresh_Datasets_nd_InputData",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146269"
+  },
+  "f8c80b839863f1c2d3f83f83ca1d8360": {
+    "title": "PC - Regression Testing - E2E - Remove_Duplicates",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146270"
+  },
+  "e75ea61758d4bd0283834723fb58b007": {
+    "title": "PC - Functional Testing - Help file",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147406"
+  },
+  "8d3a916511373ac3c224dc135b0d9dea": {
+    "title": "Test case: Conversion of Pc to Depth",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158342"
+  },
+  "85b366aecb9ca62d7c08f12089c30f82": {
+    "title": "Test case: Decode GRPC and return value to client and save to the browser - PC and T2cut (Brooks and Thomeer)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158548"
+  },
+  "b64cad54b3b3bccf85b3e5becf764783": {
+    "title": "Test case : Enhance the Pc Clousre application to sample parameter input values (weight) from project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "159596"
+  },
+  "7258d275b7df5a4c0a400dc5d84466c0": {
+    "title": "Test case : Enhance the Pc Clousre application to sample parameter input values (Gain volume and Bulck volume) from project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "159726"
+  },
+  "790c83224a3fe828da053c1dee8d7c79": {
+    "title": "ASM - Sanity Testing - Launch PSM Module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145422"
+  },
+  "f662ffb1cd6b2d094cad267742781fa7": {
+    "title": "ASM - Sanity Testing - Validate the Outputs generated by ASM_1_Volumetrics execution",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145423"
+  },
+  "e74a74c3aa08a826cb6881e4ce02870b": {
+    "title": "ASM - Sanity Testing - Validate the Outputs generated by ASM_2_Calculation_Final execution",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145424"
+  },
+  "5bb2438961bace4d6568d7c14b5b53af": {
+    "title": "ASM - Sanity Testing - Validate the Outputs generated by ASM_3_QC_Final execution",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145425"
+  },
+  "a645d6375f41f22e7eb83dd4a22be1af": {
+    "title": "ASM - Sanity Testing - Usage Status",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145426"
+  },
+  "e2436c7e574de530c1f9c9ba96b9cec0": {
+    "title": "ASM - Sanity Testing - Family and Units appear in ASM Dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145427"
+  },
+  "fd7c7b22cfa7090a9e1aeba2d9f85a98": {
+    "title": "Python Scripts - Functional Testing - Help file",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145872"
+  },
+  "b85dd868d21b370c3e3161f03528e5a3": {
+    "title": "Test Case : Open BeggKing_KvKh_Part2 module from Shell Python scripts",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162740"
+  },
+  "5d280f5c20a1d842b7b52bcb8fc74df9": {
+    "title": "PNL - Sanity Testing - Sigma Plot appearing in Cross Plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145610"
+  },
+  "d16bf3429f442fbf82b78217abea7c3c": {
+    "title": "WM - Functional Testing - Python Script for TVDSS Interpolation Execution",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148144"
+  },
+  "5212f79c4b2aeb145c80d9b32d809e5c": {
+    "title": "Open BeggKing_KvKh_Part2 Module via Shell Python Script",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162748"
+  },
+  "c37f99d9004e19ef694273be53e057d3": {
+    "title": "Compare the python script Beggking_part2 and BeggKing_KvKh_Part2 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162774"
+  },
+  "2c1b041b656d8a305b1b737bbed5d560": {
+    "title": "CBL - Functional Testing - Check Help File",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "145870"
+  },
+  "170f667800e78e64426ca5a8d2824ddf": {
+    "title": "NMR - Functional Testing - Launch CMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146061"
+  },
+  "31f15787fa8e48ef4c28e1c06f521ffe": {
+    "title": "NMR - Functional Testing - Launch Inversion Preprocessed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146062"
+  },
+  "a89f194c85512d87824f293729a1f27a": {
+    "title": "NMR - Functional Testing - Launch BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146063"
+  },
+  "e561d07caac308502ad69e15070a454d": {
+    "title": "NMR - Functional Testing - Launch Plot and Compare Uncertainties",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146064"
+  },
+  "61144e5658586b5021e3547fbc160684": {
+    "title": "NMR - Functional Testing - Output Graph is generated in CMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146065"
+  },
+  "be290b2705b34e84ad381b9f27009f94": {
+    "title": "NMR - Functional Testing - Output Variable is generated under NMR_SHELL in CMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146066"
+  },
+  "a58c4fff163b50fb62877a10ea4287ee": {
+    "title": "NMR - Functional Testing - Output Variable is generated after deleting NMR_SHELL in CMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146067"
+  },
+  "3e8b04d3a2bbcec149399b655036d2e1": {
+    "title": "NMR - Functional Testing - Families and Unit appear for the generated Output in CMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146068"
+  },
+  "7d3d29ccf64e16fdbbf43e25ea816fd3": {
+    "title": "NMR - Functional Testing - Output Graph is generated in Permeability BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146069"
+  },
+  "5d17683d4ce618791efad692847824cf": {
+    "title": "NMR - Functional Testing - Output Variable is generated under NMR_SHELL in Permeability BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146070"
+  },
+  "5394aa9525a95c71a5bb51f56d4475fd": {
+    "title": "NMR - Functional Testing - Output Variable is generated after deleting NMR_ANSWR in Permeability BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146071"
+  },
+  "2bb1d817485dbf369e93806a09b08ee3": {
+    "title": "NMR - Functional Testing - Families and Unit appear for the generated Output in Permeability BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146072"
+  },
+  "05e6ae9f055bcde22bd408230c337237": {
+    "title": "NMR - Functional Testing - Output Graph is generated in Plot and Compare Uncertainties",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146073"
+  },
+  "fe73a6288cd21d1f135f9827236125be": {
+    "title": "NMR - Functional Testing - Output Graph is generated in Inversion Preprocessed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146178"
+  },
+  "baa23f7ef560cd86247cfed494bd5b44": {
+    "title": "NMR - Functional Testing - Output Variable is generated under NMR_SHELL in Inversion Preprocessed with usePhasedEchos as \"False\"",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146179"
+  },
+  "0d99bb57a4779dbfc6516c1e640da93f": {
+    "title": "NMR - Functional Testing - Output Variable is generated under NMR_SHELL in Inversion Preprocessed with usePhasedEchos as \"True\"",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146180"
+  },
+  "8f1ebcbbff7a7b15cece6657579635a7": {
+    "title": "NMR - Functional Testing - Output Variable is generated after deleting NMR_SHELL in Inversion Preprocessed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146181"
+  },
+  "2480d31f5ad0a5bcba3551add4550c65": {
+    "title": "NMR - Functional Testing - Families and Unit appear for the generated Output in Inversion Preprocessed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146182"
+  },
+  "aa191955b5f6d397ed4d7ed65abbd0a0": {
+    "title": "MFL - Functional Testing - No overlaping result in the logview result of Preparation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146214"
+  },
+  "5380791e117501a26c611fddbda25370": {
+    "title": "MFL - Functional Testing - No overlaping result in the logview result of Processing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146215"
+  },
+  "517389d6deb68480bd2b242219aaa269": {
+    "title": "MFL - Functional Testing - Display the Output Curve for Processing with wall thickness WTH_MIN",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146252"
+  },
+  "e8f25d2ddc0387bf051ad5eb704003aa": {
+    "title": "NMR - Functional Testing - No overlaping result in the logview result for CMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146257"
+  },
+  "1d73c1700eab2e754b2158b64dc35452": {
+    "title": "NMR - Functional Testing - No overlaping result in the logview result for Preprocessed",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146258"
+  },
+  "8460f61aad2fa5a621e1b1e1884dcb72": {
+    "title": "NMR - Functional Testing - No overlaping result in the logview result for Permeability BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146259"
+  },
+  "846182e631e25e0a0d40d2774a745940": {
+    "title": "NMR - Functional Testing - No overlaping result in the logview result for Plot and Compare Uncertainties",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146260"
+  },
+  "f0d687633f4aa87837996224dbfcdd08": {
+    "title": "NMR - Functional Testing - Rename of Inversion LWD",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146261"
+  },
+  "684c32fb6b70d615a0f7f26b56e94834": {
+    "title": "NMR - Functional Testing - Include Enhancement precision mode echoes for inversion in CMR module using complete dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146285"
+  },
+  "3e864dafc3b48f69a0863cf6f7fe2b58": {
+    "title": "NMR - Functional Testing - Validate input variables in Enhancement precision",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146286"
+  },
+  "02827a8eb5e03d8d2f9b7e92595ebd07": {
+    "title": "NMR - Functional Testing - Validate Enhancement Precision is calculated and saved for UseEPMEchoes and SkipFirstEcho as No",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146287"
+  },
+  "6523748463ec451bb628dd7f572c5369": {
+    "title": "NMR - Functional Testing - Validate Enhancement Precision is calculated and saved for UseEPMEchoes as Yes and SkipFirstEcho as No",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146288"
+  },
+  "a65961ea8f1cecae3183b85c05fdf76c": {
+    "title": "NMR - Functional Testing - Validate Enhancement Precision is calculated and saved for UseEPMEchoes as No and SkipFirstEcho as Yes",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146289"
+  },
+  "ac0164d835561c9ea853ad7245809829": {
+    "title": "NMR - Functional Testing - Validate Enhancement Precision is calculated and saved for UseEPMEchoes as Yes and SkipFirstEcho as Yes",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146290"
+  },
+  "7371483bbcc73e7fd6fc1f6032b6ac47": {
+    "title": "NMR - Functional Testing - Include Enhancement precision mode echoes for inversion in CMR module using in-complete dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146291"
+  },
+  "f46096d3e42adb1f9f13ca3a19dde548": {
+    "title": "MFL - Regression Testing - E2E - Help plugin to appear under MFL plugin",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146345"
+  },
+  "dcdf5ec02778990bb8b2cd269edaf818": {
+    "title": "MFL - Regression Testing - E2E - MFL Preparation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146346"
+  },
+  "4709ea3839fea29166737cee9d016ef4": {
+    "title": "MFL - Regression Testing - E2E - MFL Processing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146347"
+  },
+  "06cccde8a3f9b3249a892a756a6d6e07": {
+    "title": "MFL - Regression Testing - E2E - Preparation Rename",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146348"
+  },
+  "28d9412b897791a55686ae276854a059": {
+    "title": "MFL - Regression Testing - E2E - Prep_Launch_nd_ValidateOP_WithoutTallyZonation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146349"
+  },
+  "9b30c268e74bc55d669ed61791dc0f96": {
+    "title": "MFL - Regression Testing - E2E - Prep_RestrictChoiceTool_nd_ValidateOP",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146350"
+  },
+  "a9e27c619032294dae318177f1a26499": {
+    "title": "MFL - Regression Testing - E2E - Prep_ScriptToRunWithMandatoryVariables",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146351"
+  },
+  "5f5bfbbccc9245218921581edbb02ee5": {
+    "title": "MFL - Regression Testing - E2E - Prep_IdentifyDataGaps",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146352"
+  },
+  "8df19b5863970947e455872ffaea0909": {
+    "title": "MFL - Regression Testing - E2E - Proc_IdentifyDataGaps",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146353"
+  },
+  "b139790440aed875f4d606098e54da92": {
+    "title": "MFL - Regression Testing - E2E - Prep_Validate_LogView",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146354"
+  },
+  "0726286411ac425dcb1d50c7419104f7": {
+    "title": "MFL - Regression Testing - E2E - Proc_Validate_LogView with Wall Thickness",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146355"
+  },
+  "fc318f7178e4dc326e759409af45fb4a": {
+    "title": "NMR - Functional Testing - Hydrogen index correction in the step permeability BVI FFI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146469"
+  },
+  "3eeb6cd259d1cf345bd9bcf7483b0b63": {
+    "title": "NMR - Functional Testing - Validate if T2_DIST variable has full data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146470"
+  },
+  "4d67b577bb059583e4d765a896220fe4": {
+    "title": "NMR - Functional Testing - Hydrogen index correction without T2_DIST values",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146471"
+  },
+  "53790c70c4d6a4c28b5b97c33ddd37fc": {
+    "title": "NMR - Functional Testing - Calculate Hydrogen index correction with calcVendorPerm as  False",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146472"
+  },
+  "7aecf07793bb3f367f19c4fc82a40c60": {
+    "title": "NMR - Functional Testing - Calculate Hydrogen index correction with calcVendorPerm as  True and applyHICorrected as True",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146473"
+  },
+  "aa91b2e52a22b916fe6a6dd1699738aa": {
+    "title": "NMR - Functional Testing - Calculate Hydrogen index correction with calcVendorPerm as  True and applyHICorrected as False",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146474"
+  },
+  "60d5eb18a1ad2effa0a3b26ddf2486e0": {
+    "title": "WM - Functional Testing - Input data Assignment for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146479"
+  },
+  "66ba4b1571f668ba48dc8b08aeadf1c7": {
+    "title": "WM - Functional Testing - Warning message to appear if Mandatory values is missing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146480"
+  },
+  "bc175154d5e9d2ae9f073e52b7ffcbb8": {
+    "title": "WM - Functional Testing - Workflow window to appear without optional parameters",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146481"
+  },
+  "387b2e467bab0e0381c4cedaa01be793": {
+    "title": "WM - Functional Testing - Warning Message to appear in any variable is missing from the dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146482"
+  },
+  "44a598f5837ce3927cfa222bf4a91ea0": {
+    "title": "WM - Functional Testing - Warning Message to appear If the Marker data, log data, Casing Flag, Interpreter name and Geological feature are missing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146483"
+  },
+  "22e0ed675909d3469897bc40c2a7a1d8": {
+    "title": "WM - Functional Testing - Warning Message to appear If UWBI is missing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146484"
+  },
+  "472cbb6863e55fb5095fd71522d42650": {
+    "title": "WM - Functional Testing - Warning Message to appear if TVDSS is missing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146485"
+  },
+  "8e04777a21daec42eeed275cf1b66b06": {
+    "title": "WM - Functional Testing - Warning Message to appear if Index Data is missing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146486"
+  },
+  "4f2c001423912aec4167a8e3d11d21eb": {
+    "title": "WM - Functional Testing - Basic preprocessing of well log data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146596"
+  },
+  "ac851ea9a323944b86550cf90e5f0f73": {
+    "title": "WM - Functional Testing - Basic preprocessing of well log data for lateral dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146597"
+  },
+  "2c977288895606ee8ce6c278796154f4": {
+    "title": "NMR - Regression Testing - Inv_CMR_Metadata",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146436"
+  },
+  "9882a00c90953f26b6b9d9142596f9c2": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_WithMD_EPME_Y_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146437"
+  },
+  "8b3dfd674619f63693c28aa34b549ebd": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_WithMD_EPME_Y_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146438"
+  },
+  "95739405eefc7c9ff4615ba7056c04e3": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_WithMD_EPME_N_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146439"
+  },
+  "fa5da798e7a2bb5a4e965c183c160e10": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_WithMD_EPME_N_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146440"
+  },
+  "39d78888b796d51ad4cf92ccde52252e": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_WithMD_EPME_Y_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146441"
+  },
+  "0e6b896ac43e3adac7f8987e15a7986e": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_WithMD_EPME_Y_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146442"
+  },
+  "6d840765a2f7ce04a6cb592ccaac8a2a": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_WithMD_EPME_N_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146443"
+  },
+  "7f7a62b0c33cb54562016ea48b5813fe": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_WithMD_EPME_Y_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146445"
+  },
+  "5ebc42c25879773a23e431e2a0845c5b": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_WithMD_EPME_Y_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146446"
+  },
+  "743edd86479504b481aa7d3912b235de": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_WithMD_EPME_N_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146447"
+  },
+  "1754f174ba1ab2f73d76f6045adfc330": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_WithMD_EPME_N_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146448"
+  },
+  "77c53a1c62b9d7bec8aa26c48bff19f8": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_EPME_Y_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146449"
+  },
+  "0be516c34c072eb5e37919ebe64583fb": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_EPME_Y_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146450"
+  },
+  "402afbecc412fcd6cf7e9eaf1c1a07c0": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_EPME_N_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146451"
+  },
+  "2632f0911f84bac0dd0aa14d8eed35cc": {
+    "title": "NMR - Regression Testing - Inv_CMR_Display_EPME_N_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146452"
+  },
+  "c857d9999f61d9f3b7cd912ffe4f7a96": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_EPME_Y_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146453"
+  },
+  "d5f448f2ba77cec86f36cc680d8449ec": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_EPME_Y_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146454"
+  },
+  "60774c772f67e71d8a86bdabbed9f0e1": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_EPME_N_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146455"
+  },
+  "e648030b07b2768b065381f830ebced8": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_EPME_Y_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146457"
+  },
+  "661854e8899659cb20d62c572989e645": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_EPME_Y_Echo_N",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146458"
+  },
+  "d6c2281ad059d394a9a892249eccd584": {
+    "title": "NMR - Regression Testing - Inv_CMR_Save_n_Disp_EPME_N_Echo_Y",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146459"
+  },
+  "ef33384ca8df1f8b3655d419af80468d": {
+    "title": "NMR - Regression Testing - Inv_Preprocessed_With_MD_PhEcho_T_Lmda_T",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146461"
+  },
+  "922c7298c4bf092afb846503e7ecfb5e": {
+    "title": "NMR - Regression Testing - Inv_Preprocessed_With_MD_PhEcho_T_Lmda_F",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146462"
+  },
+  "ba20e2f6af1fb3d8e84fffe0d72b5d24": {
+    "title": "NMR - Regression Testing - Inv_Preprocessed_With_MD_PhEcho_F_Lmda_T",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146463"
+  },
+  "7a7aa187d7d6e1e6f722b61b892ca75b": {
+    "title": "NMR - Regression Testing - Perm_BVIFFI_With_MD_CaclVendorPerm_F",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146464"
+  },
+  "5deb9e86d834aa0d008c1569135f8dc5": {
+    "title": "NMR - Regression Testing - Perm_BVIFFI_With_MD_CaclVendorPerm_T",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146465"
+  },
+  "ef552f2faa4c3382a516a39c559ad2bf": {
+    "title": "NMR - Regression Testing - Uncertainties_With_MD",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146466"
+  },
+  "88d02c9615eea27c58b87d0dfc753858": {
+    "title": "WM - Functional Testing - Marker Data Preprocessing at the Well Total Depth",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146644"
+  },
+  "9ef3d153aa236cfd7d9f0be236959eec": {
+    "title": "WM - Functional Testing - Display the name of the markers near the casing ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146645"
+  },
+  "c4e9bb8b44cc1a5a4154622612a52d95": {
+    "title": "WM - Functional Testing - Display the duplicate markers  ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146646"
+  },
+  "a3fa17adeff5625eff7132501fccefcd": {
+    "title": "WM - Functional Testing - Input Dataset Quality Check for CPA/PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146647"
+  },
+  "c84009c6cd7151101abbd845e3af2feb": {
+    "title": "WM - Functional Testing - Input Dataset Quality Check for spurious data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146648"
+  },
+  "346654380758374c5b6709198d9e9b50": {
+    "title": "WM - Functional Testing - Input Dataset Quality Check for 80% data availability",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146663"
+  },
+  "df70bacba049f9fa04a757f757a56320": {
+    "title": "WM - Functional Testing - Execute PCA & Save the Output",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146688"
+  },
+  "da24dc248959c9b7e451d8e96c5cc922": {
+    "title": "WM - Functional Testing - Execute CPA & Save the Output",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146831"
+  },
+  "ffc17772aa2163839bf23b60eb7a249a": {
+    "title": "WM - Functional Testing - PCA Output to appear in the CPA workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146832"
+  },
+  "dc36a73afd552dba38f24bc008568227": {
+    "title": "WM - Functional Testing - Visualize the PCA output : Outlier Score",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146833"
+  },
+  "5d62a877c40d0c04dbbf0f507b93dcad": {
+    "title": "WM - Functional Testing - Mandatory and Optional fields appear for PCA Workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146939"
+  },
+  "84f67f13b56b12cb301b5efa3f708d2b": {
+    "title": "WM - Functional Testing - Mandatory and Optional fields appear for CPA Workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146940"
+  },
+  "820036e1053abb4184f4d009551498d1": {
+    "title": "WM - Functional Testing - PCA not to launch without Mandatory Fields",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146941"
+  },
+  "2829a7fe69ebea0748a6ff06955cfba3": {
+    "title": "WM - Functional Testing - CPA not to launch without Mandatory Fields",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146942"
+  },
+  "5930ac62592588636ac4167832d12422": {
+    "title": "WM - Functional Testing - Visualize the all well output plot of PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "146977"
+  },
+  "779d356013110a17872dc8a9440412cb": {
+    "title": "WM - Functional Testing - Option to Select Geological Feature and Interpreter for PCA Workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147066"
+  },
+  "872395eb9962de040ef7e2eee9b692ea": {
+    "title": "WM - Functional Testing - Option to Select Geologic Feature and Interpreter for CPA Workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147067"
+  },
+  "ed037c2166458c64434cb4f71f662005": {
+    "title": "WM - Functional Testing - Visualize the CPA output : Outlier Score",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147069"
+  },
+  "55de7a5e7bb3c77e9b53b6909e6e3eac": {
+    "title": "WM - Functional Testing - Input data for TVDSS Interpolation Workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147163"
+  },
+  "8e41e7273529956e80d635952e14cedd": {
+    "title": "WM - Functional Testing - Mandatory and Optional fields appear for TVDSS Interpolation Workstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147164"
+  },
+  "0f5ab17c19a0354fc1b007184fc481bf": {
+    "title": "WM - Functional Testing - TVDSS Interpolation Workstep not to launch without Mandatory Fields",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147165"
+  },
+  "6164f99aa38e8cea5f7a747b031631a9": {
+    "title": "WM - Functional Testing - Option to Select Geologic Feature and Interpreter for TVDSSInterpolationWorkstep",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147166"
+  },
+  "696614d1fb6628c8daf62b7f82c2a73f": {
+    "title": "WM - Functional Testing - Executing TVDSS & Save the outputs",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147167"
+  },
+  "006050284f45a83872bfde9aba79995d": {
+    "title": "WM - Functional Testing - Visualize the Output Plot all well for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147196"
+  },
+  "61b2e635227f5ab99169ec10870d387d": {
+    "title": "WM - Functional Testing - Visualize the Output Plot per well for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147197"
+  },
+  "e29642764ad09291c29345d84982d3e0": {
+    "title": "WM - Functional Testing - Visualize the Output Plot per well, per log for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147198"
+  },
+  "5e13ad14a144c06f46f9ceae941dc2a2": {
+    "title": "WM - Functional Testing - Visualize the Output Plot per well, per log, per marker for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147199"
+  },
+  "373663c373cec95e7ab3f15e93a578d7": {
+    "title": "WM - Functional Testing - Default values under PCA Parameters tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147200"
+  },
+  "e891904f1ca39ec1633ba58e64a7dd0a": {
+    "title": "WM - Functional Testing - Default values under CPA Parameters tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147201"
+  },
+  "1f5192ef30840d3c92d39700a605aa18": {
+    "title": "WM - Functional Testing - Default values under TVDSS Interpolation Parameters tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147202"
+  },
+  "9261118a8075a23f3c275bfc9c141adf": {
+    "title": "WM - Regression Testing - InputDataAssignment",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147072"
+  },
+  "6e100a9a2cbca775df14f8a48facb559": {
+    "title": "WM - Regression Testing - Launch_PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147073"
+  },
+  "8c3e40840aa452174f5ece045af6d919": {
+    "title": "WM - Regression Testing - Launch_CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147074"
+  },
+  "002e11dfea9dfc92a7e035be373423eb": {
+    "title": "WM - Regression Testing - PCA_Mand_Opt_Field",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147075"
+  },
+  "d05d97828310f633dc5444ab8322924b": {
+    "title": "WM - Regression Testing - CPA_Mand_Opt_Field",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147076"
+  },
+  "48117894cfe6aa41cb823abd4704e9be": {
+    "title": "WM - Regression Testing - QualityCheck_nd_Execute_PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147077"
+  },
+  "e08ac1cc081ab09c1eb9f5087269c157": {
+    "title": "WM - Regression Testing - QualityCheck_nd_Execute_CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147078"
+  },
+  "00bf8b205ccb86a05a903c5a088da0cb": {
+    "title": "WM - Regression Testing - TVDSS_Mand_Opt_Field",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147394"
+  },
+  "46b40e5f47a9d53c59e74fff6c65261c": {
+    "title": "WM - Regression Testing - TVDSS_Delta_Easting_Northing",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147395"
+  },
+  "45af5928d2f865638161a496e737ef46": {
+    "title": "WM - Regression Testing - TVDSS_QualityCheck_nd_Execute",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147396"
+  },
+  "169717f549bcd0c1dd4817697e8fa197": {
+    "title": "WM - Regression Testing - DefaultParameters_PCA_CPA_TVDSS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147405"
+  },
+  "0ecd40f376212c1c1d58933e6069e221": {
+    "title": "NMR - Functional Testing - Check Processing time",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147377"
+  },
+  "82ad53e1185912b2653703c7ad744121": {
+    "title": "WM - Functional Testing - \"Outlier Score Output\" Tab is created for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147390"
+  },
+  "9d0847e521f9162a64a18c0a6904e218": {
+    "title": "WM - Functional Testing - Show the outlier score table for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147391"
+  },
+  "532fcfbfc6557061f1688c9c7a9451ff": {
+    "title": "WM - Functional Testing - Mouse Over feature on output curves for PCA Workstep Log vs Relative TVDSS Plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147393"
+  },
+  "89609d14fc477abf936830e6fbd6f5dd": {
+    "title": "WM - Functional Testing - Display of output results from Change Point Analysis(CPA)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147423"
+  },
+  "cee3cf1404efc61aa1ccf30848dfc6f4": {
+    "title": "WM - Functional Testing - CPA Log View to update per well and per log",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147424"
+  },
+  "a13e801d5248a20181443e5a1b13130a": {
+    "title": "WM - Functional Testing - Save and Export the Outputs for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147444"
+  },
+  "94ca2b8f7ae2c0e35a829fa661313b5d": {
+    "title": "WM - Functional Testing - Save and Export the Outputs for CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147445"
+  },
+  "8e088464b7750207bf7304cc14ff7579": {
+    "title": "WM - Functional Testing - Save and Export the Outputs for TVDSS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147446"
+  },
+  "83d103fa5c0e465f75de91bc83b67fef": {
+    "title": "WM - Functional Testing - CPA Scatter Plot Changes",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147554"
+  },
+  "a59ca60f799ae93cad09ec16a2bc6f4f": {
+    "title": "WM - Functional Testing - Visualization of the Output data CPA in Table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147565"
+  },
+  "1e3246d1a0043d7b0c91b491f1ab97bb": {
+    "title": "WM - Functional Testing - \"Output Summary\" Tab is created for CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147566"
+  },
+  "5e9fdd06f507967e42c1645855c0fffc": {
+    "title": "WM - Functional Testing - Check Usage Statistics",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147580"
+  },
+  "ee208cd5b8ddd7d1660a6cafa0e160ae": {
+    "title": "NMR - Functional Testing - Help file",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147584"
+  },
+  "e28a8ae5652eb2ae2b4dccd1aeee4409": {
+    "title": "WM - Functional Testing - PCA Plot changes",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147585"
+  },
+  "7a4bef988ef6b3985431da094a279bad": {
+    "title": "WM - Functional Testing - License Checker  Well Marker QC",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147620"
+  },
+  "a9f84472410a19adbae22bbe6174f024": {
+    "title": "WM - Functional Testing - Create new families for WellMarker",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147631"
+  },
+  "859e62af9484878b0f7dd0a59a51a073": {
+    "title": "WM - Functional Testing - Duplicate Well Marker Q.C in PCA, CPA, TVDSS Interpolation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147635"
+  },
+  "68f3b0643e74c5fa28f5dfaf144fc54b": {
+    "title": "WM - Functional Testing - Marker Outlier Score Scatter Plot : Limit the Log count  to 5",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147639"
+  },
+  "bd65af42ab14bf3c3ea9534b6c2ed6d4": {
+    "title": "WM - Functional Testing - Zone Name as the Family in the Input Data Assignment for PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147772"
+  },
+  "b9338424233656560ad80bbbd0776f45": {
+    "title": "WM - Functional Testing - Zone Name as the Family in the Input Data Assignment for CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147773"
+  },
+  "fc197f694f4f97a44bb0a90ff9aef46d": {
+    "title": "WM - Functional Testing - Zone Name as the Family in the Input Data Assignment for TVDSS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147774"
+  },
+  "abfcd3fb58ca2c52506d29c317a89a4e": {
+    "title": "WM - Functional Testing - Logs and Markers Preprocessing Tab in PCA should be uneditable and blank by default",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147826"
+  },
+  "21c69aa246a80e0aae8a267d476b293e": {
+    "title": "WM - Functional Testing - Logs and Markers Preprocessing Tab in PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147827"
+  },
+  "69927d7d87b0f85ef2b5c4ee44bb5a9f": {
+    "title": "WM - Functional Testing - Hovering Option for Marker Name Vs Outlier Score under PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147828"
+  },
+  "80a8f8f6289f3f88ab5f33d228211832": {
+    "title": "WM - Functional Testing - Logs and Markers Preprocessing Tab in CPA should be uneditable and blank by default",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147829"
+  },
+  "e50ea1f36e4af71389f21606fbee78fc": {
+    "title": "WM - Functional Testing - Logs and Markers Preprocessing Tab in CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147830"
+  },
+  "7f5a4f3a0e29c878a796e40786cdd211": {
+    "title": "WM - Functional Testing - Script for the well header data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147831"
+  },
+  "ce1f8c0eb44ae36f99e996e4a4c5fcfc": {
+    "title": "WM - Functional Testing - Logs and Markers Preprocessing Tab in TVDSS should be uneditable and blank by default",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147871"
+  },
+  "4ad74b57b60a4adbec78176a9d13e59b": {
+    "title": "WM - Functional Testing - Logs and Markers Preprocessing Tab in TVDSS Interpolation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147872"
+  },
+  "9490bd447fef7a5dc7670d042b000367": {
+    "title": "WM - Functional Testing - TVDSS Interpolation tab Input Data Assignment: Remove Logs",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "147891"
+  },
+  "a4d2ca7a413d8e1e3204ef49dcdadc0b": {
+    "title": "WM - Functional Testing - Filtration for PCA output summary",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148129"
+  },
+  "48b64ffa31c40ccdd8828b5dd77f2694": {
+    "title": "WM - Functional Testing - Filtration for CPA output summary",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148130"
+  },
+  "ae2ec28daa1fe8a17c04caa83fdba505": {
+    "title": "WM - Functional Testing - Filtration for TVDSS output summary",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148131"
+  },
+  "c89106d92891b14010b3eb36c77f2725": {
+    "title": "WM - Functional Testing - Help file",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148132"
+  },
+  "a2ec7b5206a1f5d7fa6e4795dcabb90e": {
+    "title": "WM - Functional Testing - Units Consistency for PCA/CPA/TVDSS Interpolation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148145"
+  },
+  "b457186660c48038f34471e18049bd85": {
+    "title": "WM - Functional Testing - Near Casing Description in PCA Worksteps",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148186"
+  },
+  "e2d3b367de9d9c5cdb337fec32299927": {
+    "title": "WM - Functional Testing - Near Casing Description in CPA Worksteps",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148187"
+  },
+  "22b70d26461704b2812fcec29507d63a": {
+    "title": "WM - Regression Testing - Execute_UWBI_Kickoff_PythonScript",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148340"
+  },
+  "c1b52933f227750e7743519d3d8f0c7e": {
+    "title": "WM - Regression Testing - Duplicate_WM_QC_PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148341"
+  },
+  "76c3e6672a817743affe5cd151223be8": {
+    "title": "WM - Regression Testing - Duplicate_WM_QC_CPA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148342"
+  },
+  "f0082e864669e3ad515a37085f161794": {
+    "title": "WM - Regression Testing - Duplicate_WM_QC_TVDSS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148343"
+  },
+  "0719ab3bebe36133f888ddb4a84c3acc": {
+    "title": "WM - Regression Testing - Launch_PCA_WithZone",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148344"
+  },
+  "b3b310d93b3277c598ce1b161aa1e7fc": {
+    "title": "WM - Regression Testing - Launch_CPA_WithZone",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148345"
+  },
+  "50a8de1fbe6ab07b9479b1c87654070c": {
+    "title": "WM - Regression Testing - HelpFile",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148346"
+  },
+  "437ca398699e8310689fe5a33ff6317b": {
+    "title": "WM - Regression Testing - Unit_Consistency_PCA",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "148347"
+  },
+  "de21adb8b55140a01684f3b6a96e2cbf": {
+    "title": "ADS:Functional- Testing -MultiWell/Dataset Display - Multi data set from different well",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149462"
+  },
+  "527940b2955af4b859f277f21b5080d5": {
+    "title": "FOVis-Functional Testing-Saving the data in project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149456"
+  },
+  "fe419aba6b0d4fdb3ff67a24043af128": {
+    "title": "FOVIs-Functional Testing- Option to tag data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149458"
+  },
+  "474d4d7de6b708bebb48017013be25b4": {
+    "title": "ADS:Functional- Testing -MultiWell/Dataset Display - Single Dataset same well",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149461"
+  },
+  "99ec26a39389faa794a0bcd577f0a780": {
+    "title": "ADS:Functional- Testing -MultiWell/Dataset Display - Multi data set from same well",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149463"
+  },
+  "c22601231ade1b3117e7a71fdef8dc6e": {
+    "title": "Automation-Input Data Assignment : Automated Depth shift",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149593"
+  },
+  "aa0e18e52ee07c1f21ffff5d26a7be41": {
+    "title": "Automation - Notifying the user about the progress of downloading",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149595"
+  },
+  "532667f9f5671b43ed01ddaf32ca80d9": {
+    "title": "Automation -Downloading data for custom time ranges to Techlog project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149596"
+  },
+  "83b4c1ad5130b962ba94f718f5ea2484": {
+    "title": "Sanity Testing - Verify Flag Plugin",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150175"
+  },
+  "a3d177a681e5b5c39600b2e7b1a057d9": {
+    "title": "FOVis-Functional Testing-Saving the Sidetrack well data in the project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149453"
+  },
+  "916cb977304963cffeeaac3b442ac69d": {
+    "title": "FOVis-Functional Testing:Downloading Input data for Pre-defined time ranges to Techlog project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149459"
+  },
+  "1341b1caefe958dee856621e57dafa54": {
+    "title": "FOViss-Functional Testing-Retrieving List of avaialble fiber data from FOVIS server",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149460"
+  },
+  "3a8b5097efad339aef0293ac19dcf6d5": {
+    "title": "Infra Stabilizing Server (Process) Manager and FOVis gRPC SErver",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "149598"
+  },
+  "4373ff59e015e9570efaf3c6079bb6b6": {
+    "title": "Usage stats testing for FOVis",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150179"
+  },
+  "8a412afb3fec41147a60f9262f3b4018": {
+    "title": "Test Case :  Create SHM-NMR Plugin ",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152658"
+  },
+  "bf91cc43668954ca22051c1cc30a425a": {
+    "title": "Test Case : Add support for Contact angle (Theeta) as an input for SHM-NMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155360"
+  },
+  "9c277cfec27f7272ba481fb0b9137f8f": {
+    "title": "Test case: Usage stats for Apply model to NMR Log",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158607"
+  },
+  "b3087566d2441b02c98ed4948f79d41f": {
+    "title": "Test case: Integrate helpfile to release build for SHMNMR: Apply Model to NMR Log",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158947"
+  },
+  "6fd14779d6236b2c082ef524ef92c7af": {
+    "title": "Test Case:Showing the T2cutoff on NMR log in the log view display",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "159990"
+  },
+  "4dd3003427d32767612e7046b1a15af5": {
+    "title": "Test Case: Remove Capillary pressure reservoir (array) from input family",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154945"
+  },
+  "872db43b6811282cc7bd599067aa3526": {
+    "title": "Test Case: Handle the PC_IFT1 calculation, in case of input family of the capillary pressure as Capillary Pressure IFT1(Array)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155361"
+  },
+  "aeb9b501ca2efaf619fc9d8a5de9c71d": {
+    "title": "Test Case: Set Parameter Limits for Capillary Pressure",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155414"
+  },
+  "d0cdf2eb13a32631a2942956d7975994": {
+    "title": "Test Case : Functional Testing , Save the capillary pressure model for group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156399"
+  },
+  "f8bec61001893089888f54ad4d56e657": {
+    "title": "Test Case : Functional Load the existing Capillary Pressure model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156567"
+  },
+  "745605b773a8683db0efa0da2063f226": {
+    "title": "Testcase: Functional testing Recalucuation of the of outputs based on the loaded Capillary Pressure model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156696"
+  },
+  "2b8d46eb6061468fcb811049a9c79fa2": {
+    "title": "Test case : Change the icon for saving XML and import Capillary Pressure Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158783"
+  },
+  "702b9b5ec1687d906a7715167e31ea9d": {
+    "title": "TestCase:Make \u201ccore permeability\u201d a mandatory input (Family Equivalence Window)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157814"
+  },
+  "d754bbea8a30a0991ab58300c0233e7d": {
+    "title": "Show the Warning message in output window when Permeability not selected in family equivalence window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158070"
+  },
+  "5cdeb4f28802d64c06caf2be378a82d9": {
+    "title": "Testcase: Show the error message in output window when Permeability related trend is there in trend table (Permeability not exist in the project browser)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158078"
+  },
+  "0fbb18108d5ad0d1aee2ede602232c3e": {
+    "title": "Test case: Functional Testing Velocity parameter calculation for Combined Oil and Gas Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150793"
+  },
+  "0077445fe7238cd6f83439e398288492": {
+    "title": "Test case : Functional Testing Input validation Oil model - Warning message",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150794"
+  },
+  "10d7394731948a788056c4f7e4fbcfd4": {
+    "title": "Testcase : Functional Testing Saving Output in Techlog Oil Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150795"
+  },
+  "25015766c0848f961c311c9b9b8c75ab": {
+    "title": "Testcase:  Functional Testing Verify brine UI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150796"
+  },
+  "b8bdaf1ac893c9e5d13cbf0c72a5f6ba": {
+    "title": "CBL - Sanity Testing - Migrate Plugins from TFCS to GitHub",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "144037"
+  },
+  "3ff9a509bc529c515c3e22b94e1f472c": {
+    "title": "Automation:  Functional Testing verify the calculations for oil",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151537"
+  },
+  "c1c928d1f0e03982bc21697419576841": {
+    "title": "Automation: Functional Testing Verify Oil UI fields",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151538"
+  },
+  "b3606a2cc379d4451501964aa3e8b375": {
+    "title": "Functional Testing Bubble point pressure parameter calculation for oil model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150637"
+  },
+  "29551bf854098600a8d2b3910e274ee8": {
+    "title": "TestCase: Functional Testing Viscosity parameter calculation for Oil Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150639"
+  },
+  "1a063db04f4c792d18e4670a6f5770ae": {
+    "title": "Functional Testing Veirfy all the Flag modules for change of units from Mpa to Gpa and PSI to kPSI",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151852"
+  },
+  "50cd3d2e76e8fec4c035fb98b019517f": {
+    "title": "Functional Testing - Brynzdia validations",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152316"
+  },
+  "e0486de75cb93f8cb99b709074d8e664": {
+    "title": "Test case : Input data Type Mandatory Optional",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152757"
+  },
+  "ca38e8780c06acba7a6d7520d3b3ec8d": {
+    "title": "Test Case : UI for Co2 calculation Oil Gas Brine",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152785"
+  },
+  "54a88ca1d9278e82ab38acf666c15a9b": {
+    "title": "Test case UI : Functions, Parameters, trends",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152824"
+  },
+  "0ea3b3eb1b00697b6b3a750fbef9c5a8": {
+    "title": "Testcase: Velocity Co2 parameter Calculation: Gas model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153080"
+  },
+  "be39816cbb1accddc54b3937141bbe3e": {
+    "title": "Test case: Density & Modulus Co2 parameter Calculation: Gas Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153081"
+  },
+  "8a2934bb232da89b97f480dbc2757c04": {
+    "title": "Test case : UI creation for Group - Oil Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153621"
+  },
+  "ede39d4d8191fac1dbed9f90ffab7b7d": {
+    "title": "Enabling calculation Oil Group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153778"
+  },
+  "c8f7c7a599a1521a365886df75093fc5": {
+    "title": "Test Case: Dynamic increase and decrease in grouping",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153735"
+  },
+  "eede10eae53277da0f921767e748d0f8": {
+    "title": "Test Case:  Functional Testing Verify calculations  for Velocity Model ,Density  Model and bubble point calculations",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150399"
+  },
+  "2cea9d26a1f9af4a3a6536c85c403996": {
+    "title": "Functional Testing Verify GAS UI model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150406"
+  },
+  "f28e744239b28d1aae52292dc87cd53f": {
+    "title": "Functional Testing Calculating English unit system for Oil Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150610"
+  },
+  "e90e35811a713270ac4bfe3d2d7f3c73": {
+    "title": "Functional Testing Test Enabling English unit system for Oil model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150638"
+  },
+  "30aaae10f1172596f15459f9ea24583c": {
+    "title": "Test case : Functional Testing Velocity parameter calculation for Gas Model (Global and light gas )",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150640"
+  },
+  "0e39d42dc9169141ea7c3b83ab635013": {
+    "title": "Test Case : Functional Testing verify density and Modules parameter calculation for Oil model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "150641"
+  },
+  "4663ede61e649008baccb24e02698541": {
+    "title": "Functional Testing Density parameter calculation for combined oil and gas model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151095"
+  },
+  "52d7b45d75b53d3736f75638081e26fb": {
+    "title": "UI Enhancement:  Functional Testing Bubble point pressure for Alshammasi model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151100"
+  },
+  "d9bbe6e27e93749ebf5fdf21cdec6dae": {
+    "title": "Functional Testing Enabling English unit system for all models in Gas (Light, Global and Combined)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151101"
+  },
+  "7b40ccb3f191edf422e79c4c8d557238": {
+    "title": "Functional Testing Viscosity Calculation- Gas Model (Light, Global and Combined)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151102"
+  },
+  "f1d2bfd669360997ccdfd012d72b51e1": {
+    "title": "TestCase: Functional Testing Input validation Gas model -Warning message (Light, Global and Combined)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151103"
+  },
+  "0c3f827c0f0f43bc029afdca25f9f856": {
+    "title": "Test case :  Functional Testing UI for Condensate parameter calculation :Condensate Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151104"
+  },
+  "96f3e02fe015821faf0e9dae38e2b062": {
+    "title": "Test case : Functional Testing UI for HC gas model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151105"
+  },
+  "83ade25c2fa36865ea94490a03ba43c9": {
+    "title": "Functional Testing Saving Output in Techlog - Gas Model  (Light, Global and Combined)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151106"
+  },
+  "f32fe5be0a94b8a3b1fa5e6bd644f65b": {
+    "title": "Functional Testing UI for Dew Pressure parameter calculation-Gas Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151107"
+  },
+  "a89377fb37d659f5dd50ea697194cf68": {
+    "title": "Test case : Functional Testing Composition tab: For Light, Global ,Combined and HC models",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151108"
+  },
+  "c6674e787583c46a495da1c953d5f2ed": {
+    "title": "Functional Testing :  Functional  Testing Output Property calculation when p<Pb = not valid",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151240"
+  },
+  "4a7ea137639e4d587c98ae271a2775fe": {
+    "title": "Test Case :  Functional Testing Velocity Density Modulus and Viscosity calculation for HC model and validation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151241"
+  },
+  "1bbdfd43b040c2116c04ad9fb0bc0215": {
+    "title": "Test Case : Functional Testing verify Saving of Output in HC Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151242"
+  },
+  "a9cc73a44b558a770f962fa2e5c286aa": {
+    "title": "Test Case : Functional Testing Viscosity calc for Brine and pure water and Resistivity in brine",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151512"
+  },
+  "9c5096e889bc4c02eeecc0be84c95ff3": {
+    "title": "Functional Testing Display and save GORmax when P<Pb",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151692"
+  },
+  "f37331bd6b4327a6ec997935e65904d3": {
+    "title": "TestCase : Functional Testing Dew Point pressure parameter calculation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151701"
+  },
+  "c72703c79c421dfcbe6cf2cb761d9a1b": {
+    "title": "Testcase: Functional Testing Update in the input parameters in Bryndzia model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151836"
+  },
+  "8b9454d2f12545294c57dbda11256d60": {
+    "title": "Test case :  Functional Testing QC of volumetric Dewpoint pressure Composition pure water and Brine models",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151837"
+  },
+  "c2b16e21a0a0a813779da48683f0254a": {
+    "title": "Functional Testing Verify Rounding of Output Values in all the models",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151853"
+  },
+  "d6e6a6c3c8e58b1073d4c2a6141ea72b": {
+    "title": "Functional Testing Verify in all the modules that NA is displayed in out put when imaginary out put value is calculated",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151854"
+  },
+  "aa9d5bb81289027187e198f02a2af802": {
+    "title": "TestCase:  Functional Testing Handling <Blank> inputs for all the models",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151984"
+  },
+  "679bd16180311edd2e99b53c1cde5d96": {
+    "title": "Testcase: Functional Testing Test Flag Usage stats",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151987"
+  },
+  "c14fa668cf492fcee86483af4ad4afbf": {
+    "title": "Test Case: Functional Testing Verify Suffix of the labels in dew point pressure view",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152007"
+  },
+  "cd53b3f27aecdeb243e30c125fff2c34": {
+    "title": "Test Case : Functional Testing verify export to csv in oil model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152019"
+  },
+  "a5b1daa7afcf04fec4e8bdda92128b62": {
+    "title": "Test Case : Functional Testing  Verify L/L is replaced by m3/m3 across the flag models",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152158"
+  },
+  "01ba3d40273890d8d00436624f0ace53": {
+    "title": "Sanity Testing Flag help file automation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152695"
+  },
+  "dc5794501ffbda5d323724d4fe805f96": {
+    "title": "Functional Testing - Brynzdia model verify csv",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152696"
+  },
+  "898ef85384ea01fc41eb1a851e35a5fd": {
+    "title": "Functional Testing Brine CVS verification",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152697"
+  },
+  "6fa1647fec9a8ef96b2c0e26f47396c5": {
+    "title": "Density and Modulus H20_Co2 mixture calculation : Brine and pure water",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153235"
+  },
+  "fcde829126317b894dc6b3d99424cfe4": {
+    "title": "Test case : Brine Model: Velocity H2o_Co2 mixture calculation: Brine, Pure Water",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153236"
+  },
+  "9d7d449d338c53ad37d6a34cabe42529": {
+    "title": "TestCase: Input validation for C02-Oil Gas and Brine Model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153428"
+  },
+  "47d48ef195fe61326f1bd538f56dec43": {
+    "title": "Test case : Save all outputs for co2 :Oil gas and brine model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153479"
+  },
+  "d6e9d09062c4752a8c01e8c808219430": {
+    "title": "Testcase: Automatic update of units in FLAG",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153615"
+  },
+  "47cc7669ca7e9a31ccf095fcc92a4e4e": {
+    "title": "Test case: Save the group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153786"
+  },
+  "cf087aba557ca924fe1a9c97febb2eff": {
+    "title": "Test Case : Copy Paste Functionality",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153907"
+  },
+  "b41de130eac0f5f663d2e5d925fb2c6f": {
+    "title": "Testcase: verify GOR max enhancement changes",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154079"
+  },
+  "296780002fda2c768dc050304b9c99d6": {
+    "title": "TestCase: Validating input parameters in Group_Ui Table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154098"
+  },
+  "f8b9dc19bd948db1efc3e12151f46b24": {
+    "title": " Functional Testing Test SLB plugins before UAT",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "151690"
+  },
+  "bf37d033b8fd12af6d27b175cdf6a547": {
+    "title": "Test Case : Set the Parameter Limits for Capillary Pressure_Brooks Corey and Thomeer for IFT, lab, reservoir, height",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155399"
+  },
+  "4c05f39da007b44bb00c49468e2de31c": {
+    "title": "Grouping -Auto update the Matrix plot based on the change in the trendline calculation for each group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155445"
+  },
+  "9be7805a14cc96a159aa4f79421ca37c": {
+    "title": "verify installation path for SLB plugins",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155461"
+  },
+  "713267dc84a40ac911a6ce6ffcebb9c8": {
+    "title": "Verify Techlog installtion -Step1",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155462"
+  },
+  "0ec90165bbe3197dee717c54ecbb8f2c": {
+    "title": "verify SLB plugins are installed in Techlog Step3",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155463"
+  },
+  "da6196dcce15817106aec5af18f90422": {
+    "title": "verify shell custom file folder structure-Step4",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155464"
+  },
+  "44f45a247165365bbe8c3ee17d5ba33e": {
+    "title": "verify all the files are updated with new families.Step-4",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155465"
+  },
+  "b3ad9712e13665fe6fc7167bc549df18": {
+    "title": "TestCase: Enhance the single well crossplots",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155780"
+  },
+  "51ad8736ef597b789dc19cddda091b85": {
+    "title": "Test Case: Enhancement of Co2 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155844"
+  },
+  "aa513c7ab77480edb6161d8c1621ffae": {
+    "title": "Test Case : UI:Display Options,type",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154854"
+  },
+  "6113ceba78d29ccc070e7e53e72d907a": {
+    "title": "Test case : Display Matrix Cross plot",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153922"
+  },
+  "71d3905f22f790c31690665350443e0a": {
+    "title": "TestCase: Handling of cross plots for multiple wells",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156043"
+  },
+  "0920349e305f745d75c4c26ba159957c": {
+    "title": "TestCase: Address the SME feedback on SHMNMR module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156119"
+  },
+  "d0a57b8d139aded7db5fa96e0056929e": {
+    "title": "Grouping - Auto update the cross plot based on the change in the trendline calculation for each group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156197"
+  },
+  "36739cee6e4988c14ccf3101c3e2db30": {
+    "title": "Functional Testing: Grouping - Auto update the Histogram plot based on the change in the trendline calculation for each group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156338"
+  },
+  "8e386597936f5fa2c10527af6bbdf8f1": {
+    "title": "Test case: Multi dataset handling with different size of samples for each depth",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156572"
+  },
+  "b4e0da2e76443939dfe6953ed78d8469": {
+    "title": "Test case : Display Single Crossplot from Display matrix",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156582"
+  },
+  "5041b82e3ac0a8405612803456869d1e": {
+    "title": "verify Histograms for on the fit on the model are displayed properly",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154700"
+  },
+  "8acb5b8aa0e1962884ef7b5f8d3c1e37": {
+    "title": "Testcase: Implement the SLB suggested options for save CPM model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156793"
+  },
+  "d2bdeab4454ae1ef808a3bdeba3a2654": {
+    "title": "Test case: Use column functionality in computing trendline CPM and FIT calculations",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156788"
+  },
+  "3050f67eac3d3d378b495552e3ff96b6": {
+    "title": "TestCase: Consider the trend change for freeze option",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157026"
+  },
+  "7e040bc4f7ad514899b7b81b619c040a": {
+    "title": "TestCase: Usage stats for SHMNMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156997"
+  },
+  "a9429d970f5528226072415400f8d109": {
+    "title": "TestCase: Verify Table with inputs and options to select for grouping",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "152957"
+  },
+  "ff7ee1c2c467d127e802153dfde7d2f8": {
+    "title": "TestCase : Implimentation of Linear regression curve fitting",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153109"
+  },
+  "f51aa4abaecb1f73756047ceaeac0c34": {
+    "title": "Test case : Implementation of Exponential curve fitting",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153237"
+  },
+  "7e5b4546a1afa4123a7faa1f05ca0fb2": {
+    "title": "TestCase : Implementation of Avg/Constant curve fitting",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153474"
+  },
+  "fdf27def1581791e922444aaca4c8b3b": {
+    "title": "Test Case : Filtering of the group table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153475"
+  },
+  "72d49c46851de4379c1c32c16bc4d8b9": {
+    "title": "Testcase: Implementati0on of power curve filtting for t2irr t2max pce and N, G",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153476"
+  },
+  "6d77054bacd9d397b598925a2fdadfc2": {
+    "title": "Test case : Implementation of Logarithmic curve fitting",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153480"
+  },
+  "ef4a612593c91f6af2de9878b9d2e102": {
+    "title": "Test case : Implementation of R square algorithms for trend lines : Step 3",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153481"
+  },
+  "b6281c02220e6166c1147d82d7afe44f": {
+    "title": "Constants for Curve fitting_Brooks corey Thomeer",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153631"
+  },
+  "8cfebbbf2eeb04375807e547cb2e2848": {
+    "title": "Curve Fitting-Part 2: Brooks Corey",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153632"
+  },
+  "648a0dd5a359a855c56c1dcf8e0c45f1": {
+    "title": "Test case: Freeze option",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153911"
+  },
+  "9039e43a97a13bfa18c2545927fa158b": {
+    "title": "Import functionality for the values",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153921"
+  },
+  "e461294a2f498975dc79d03a58cc9345": {
+    "title": "UI: Custom properties in Main parameter tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "153923"
+  },
+  "5968de1cd5b3381bc934b6bd8ea78bfe": {
+    "title": "Testcase: Generate T2cut_CC_FIT and Fit Error based on the inputs Brooks Corey and Thomeer",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154255"
+  },
+  "24b4600d37d3c22d64255cffcce6ca2b": {
+    "title": "TestCase:Copy the functionality_IFT_Per Group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154265"
+  },
+  "72bc65395878596106eabf5441457414": {
+    "title": "Testcase: Copy the functionality_per Group _per Expression for Laboratory",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154313"
+  },
+  "4b5cfdc32be70361e237c591bf6a1ce8": {
+    "title": "Testcase: Copy the functionality_per Group _per Expression for reservoir",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154314"
+  },
+  "32427a9d1067d10ad74a3d3c5469fe65": {
+    "title": "Testcase: Copy the functionality_per Group _per Expression for Height",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154315"
+  },
+  "dcf0dc2c0203c75f73f318852b852e81": {
+    "title": "Test Case : Filter indicator for input grid of SHMNMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154353"
+  },
+  "d1aad1c18eecf8008dd27a3bf35236f5": {
+    "title": "Testcase: Generate T2cut_CC_FIT and Fit Error based on the input Thomeer",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154550"
+  },
+  "d4ded089e7b202966c50b51ee77b8023": {
+    "title": "Verify that there is no crash on display of incorrect data in histogram",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154701"
+  },
+  "b54c54fcd33b47b9410694e7f86f8478": {
+    "title": "verify that the user is able to create group variable",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154702"
+  },
+  "4c8d14c4adf5428793f352e8b913af5a": {
+    "title": "verify user is able to view the all the groups under the group's dropdown",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154703"
+  },
+  "8c559551a94092f986e0ff20289721d6": {
+    "title": "verify user is able to view a separate tab on selection of the group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154704"
+  },
+  "e4d9fd54b7937ed30f2cd940819ef532": {
+    "title": "verify that there is no crash reported while selecting the group changing or navigating between the tabs",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154705"
+  },
+  "b305c31faab03b91b81b9e3466c9a1fc": {
+    "title": "Test Case: T2_CPM  Crossplots to be displayed(Mandatory) (Single Dataset)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "154946"
+  },
+  "b228744e23a378014982113a74ca02c2": {
+    "title": "TestCase:Rename the IFT to IFT1 in formulas for copy paste functionality",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155061"
+  },
+  "45379c0ba58e7727eb4fb9e6b32b9e04": {
+    "title": "TestCase:Rename the core input table attributes",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155062"
+  },
+  "590c9932afaf17e5fb0fa4381ff77aaa": {
+    "title": "Test Case :Grouping - Compute/recalculate the output parameters based on the trendline calculations in the group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155120"
+  },
+  "fc4c56cfa53ca419ba5361f654963d69": {
+    "title": "Test Case : Calculate the IFT1 based on the inputs of IFT1_lab abd CosTheta_Labs given in the table",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155121"
+  },
+  "62736ee46d5f180bcca59b81d0a7961c": {
+    "title": "Test Case : Grouping - Save the group model as output parameters under SHMNMR model",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155142"
+  },
+  "f8b24eb92971e14f54951070e55c3995": {
+    "title": "TestCase: Generate equation based on Grouping",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155239"
+  },
+  "63ef196507d3815f1c50381ada49a0cb": {
+    "title": "Test Case : Dynamic update of group tabs when group variable is changed from input tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155275"
+  },
+  "5f125914ce9f4b33f7fafda2bcc5fa55": {
+    "title": "Test case: Save all output parameters for each well separately under respective dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155301"
+  },
+  "32bf79c21b07ee0b96f0d29eb0b1d3bd": {
+    "title": "Test Case : Core Inputs for Grouping Table UI  is getting updated upon change in family equivalence window(Flickering)",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "155521"
+  },
+  "1531509839d4cbe81d3f902ed2a260b0": {
+    "title": "Test Case: Compute and save output based on the updated trendline calculations",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "156585"
+  },
+  "6adb8c37a9bd9b47c268c532fd1610f2": {
+    "title": "Test Case: Create SHMNMR Module2 and Group the modules under SHMNMR",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157335"
+  },
+  "30f6a103dadf26b337fb5d68b32fee7e": {
+    "title": "TestCase:Input Data type mandatory and optional",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157336"
+  },
+  "19529e3b39794c37b3b5d5c7e179b65a": {
+    "title": "TestCase:UI: Create default group tab with SHMNMR model functions.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157491"
+  },
+  "eab0ad8c55b26b3aa290b40520b90e05": {
+    "title": "Testcase: Add the parameter tab and handle the constant input values.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157614"
+  },
+  "7d5fa51573999cc60c91acff5e5b5946": {
+    "title": "TestCase:Calculation of total porosity",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157642"
+  },
+  "b4df8fb69d367fea59c8849eb0e4c4d1": {
+    "title": "Load the existing model to the trend table in default group",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "157807"
+  },
+  "78870d56b9648729cca3e4e417cdc119": {
+    "title": "Test case : Compute T2irr for all trendlines each TVDSS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158102"
+  },
+  "9b431876df9d01ebd25d732e36a92b4a": {
+    "title": "Test Case: Decode GRPC and return value to client and save to the browser - T2irr",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158202"
+  },
+  "e3737f4ba43a7d9cda318b338dc1a5f5": {
+    "title": "Test Case: Compute T2max, Pce and N/G for each TVDSS",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158203"
+  },
+  "d29bfd88b8a34adb54e616d19422b90d": {
+    "title": "TestCase: Calculation of hydrocarbon saturation and saving in project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158605"
+  },
+  "c4c5374ae94ac94436b4a82dc4db8a9f": {
+    "title": "Test case: calculation of water saturation and save in project browser.",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158782"
+  },
+  "b77820b0e6ab58fd0c4eda7a5ca6bc8d": {
+    "title": "Test case :Implement multi dataset functionality to allow user to run workflow with multi dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158948"
+  },
+  "459b2cb541848ca9514154a3bcd39618": {
+    "title": "Test Case : Decode GRPC and return value to client and save to the browser - T2max., Pce, N/G",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158288"
+  },
+  "094f81cafa488f0a81f588ba5cc5d354": {
+    "title": "Test Case : Conversion of Pce to Depth",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158439"
+  },
+  "7be866b4dbafca626fb96734553bcc9c": {
+    "title": "Test case : Calculation of t2cut off as a function of depth - Brooks Corey and Thomeer",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158440"
+  },
+  "db028897f07ea9c0cebf2136044bb132": {
+    "title": "Test case: Calculation of FFI and saving in project browser",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "158551"
+  },
+  "2788bbb0fe516070824787a257d6e638": {
+    "title": "Test Case: Verify the BeggKing_kvKh menu and submenus are available under Shell Module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162347"
+  },
+  "5c1b59bb923905ebdea3fd684274192a": {
+    "title": "Test Case: Launch BeggKing_ShBrk_Part1 Submenu from BeggKing_KvKh main menu",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162348"
+  },
+  "0d598423820e6b8f69a4ca67bd015f4b": {
+    "title": "Test Case: Launch BeggKing_KvKh_Part2 Submenu from BeggKing_KvKh main menu",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162349"
+  },
+  "ca2ed1c3b4d0816ab58f4f1e2fe7236f": {
+    "title": "Test Case: Launch BeggKing_KvKh Help Submenu from BeggKing_KvKh main menu",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162350"
+  },
+  "6d112dac55b6c47f990696b63409d4ef": {
+    "title": "Test case: Verify Default parameters from Parameter tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162460"
+  },
+  "064df13374b147a2b4cd1f3e88051026": {
+    "title": "Test case: Verify computation of shale breaks for log cutoffs and derivative/lamination curve using BeggKing_ShBrk_Part1 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162461"
+  },
+  "ff75766293e059e4f2f1dcea9489b462": {
+    "title": "Test case: Verify Saved Shale break output values in project browser under dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162462"
+  },
+  "31ad84233d58c201b96e9208548833c5": {
+    "title": "Test case: Verify visualized output from BeggKing_ShBrk_Part1 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162481"
+  },
+  "f1138511f01a4dd4dad43d33f0f52aed": {
+    "title": "Test case: Verify visualized output using Derivative filter (Lamination) function from BeggKing_ShBrk_Part1 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162482"
+  },
+  "fe1881a6738d3e88027ffe16a672147e": {
+    "title": "Test case: Verify mandatory and optional fields from family equivalence window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162587"
+  },
+  "cb4ad852b607bffa681ca154de4006d6": {
+    "title": "Test case: Map either one of the fields (Bulk Density, Gamma Ray, and Net To Gross) from family equivalence window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162588"
+  },
+  "927df4d04456c28d47705e39039e68d4": {
+    "title": "Verify submenu \"BeggKing_KvKh_Part2\" displays input family selection with all mandatory inputs",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162834"
+  },
+  "6be426a0a9a1ea75659d280d744b08a7": {
+    "title": "Validation on drag-and-drop of datasets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162835"
+  },
+  "3e06f945669159cd003912b04fcacca2": {
+    "title": "Validation when unselecting variables from input tab and running simulation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162836"
+  },
+  "b478f438df7988d050db3dbd69bfdf43": {
+    "title": "Error message for missing mandatory inputs in dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162837"
+  },
+  "36915c5e71d329af72b48c6df00c3cfc": {
+    "title": "Error message for dataset input variables with wrong families",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162838"
+  },
+  "1834627470588ffee91a7c8e379187ce": {
+    "title": "Launch Application and Check Input Family Selection",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162880"
+  },
+  "01c6764b7c62a4bd2f43b3eaf01f9867": {
+    "title": "Validation on Compute Button Click with Valid Dataset",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162881"
+  },
+  "6d8fe70f2ae30a8910964cd79fbb3278": {
+    "title": "Validation on Compute Button Click with Family Mismatch",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162882"
+  },
+  "eab988383ea4b8f582d86b3623cec48b": {
+    "title": "Log View Not Generated for Dataset with Family Mismatch",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162883"
+  },
+  "0f71039d3ba90b1bfe79e19b56445cbb": {
+    "title": "Mapping Variable to Correct Family and Generating Log View",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162884"
+  },
+  "30f791a7d63a71c7a214734532910eaf": {
+    "title": "Validation Message Format and Content Check",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162885"
+  },
+  "72db539ba2efc684fd3b81e465c5b61d": {
+    "title": "All Input Families Optional Check",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162886"
+  },
+  "cbf130b7f93666dd030f80c5ece41098": {
+    "title": "Test case: duplicated case different title but the steps are remaining same",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162692"
+  },
+  "5bc0df6478e5b4348eb9f8d0a7ca1052": {
+    "title": "Launch BeggKing_KvKh_Part2 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162755"
+  },
+  "46771691731d4c4eb80ead0104ab6633": {
+    "title": "Drag and drop input, provide computation parameters",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162756"
+  },
+  "4c1c9e9bed72b3371d107f0c6cb151d7": {
+    "title": "Mandatory input validation for family equivalence window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162757"
+  },
+  "7cdc8303aa1dfdbadac1fe0d873404fe": {
+    "title": "Compute SPF and KvKh Ratio - normal mode",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162758"
+  },
+  "00b4f39f6753d49515201acdcad6cd06": {
+    "title": "Compute SPF and KvKh Ratio with reservoir containing series of shale beds",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162759"
+  },
+  "1e5a2daa5a24b8df9244e03361dec382": {
+    "title": "Output file generation during computation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162760"
+  },
+  "c310bc51270663df1ed364acba589faf": {
+    "title": "Verify scale_method , spf_method values and observe the changes in logview when change the values of scale and spf method",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162775"
+  },
+  "cc78d9d3a271ab1783234b35e5e4eddd": {
+    "title": "Verify Net Sand Fraction, Shale Volume Fraction and observe the changes in logview when change the values of NSF and SVF field in Input tab",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162776"
+  },
+  "e53f73ca786745a1b42f15a094c31c3d": {
+    "title": "Verify the warning message from output log when we drag and drop dataset to beggking_part2 without generating output from BeggKing_part1 module",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "162777"
+  },
+  "298392edab02badecbf2c3b164b20b3d": {
+    "title": "Warning is displayed when Net Sand Fraction values are missing in a zone",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163276"
+  },
+  "3879def96b62a02b940eaba63072f97b": {
+    "title": "Warning is NOT displayed when Net Sand Fraction values are present",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163277"
+  },
+  "47050e83ab3b13d3ca9bfb26b9c5a02a": {
+    "title": "Warning is displayed for missing VSH shale break cutoff values",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163278"
+  },
+  "1cfbde49e557f84a3a1bf46a2e741025": {
+    "title": "Help file note includes information about output curve calculation",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163279"
+  },
+  "69a03f5acd5bd18753070849fc7b9ce9": {
+    "title": "Multiple zones with missing Net Sand Fraction values display respective warnings",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163280"
+  },
+  "09bf47d0c0f7db7639979760b492faf4": {
+    "title": "Warning message provides guidance to refer to help file",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163281"
+  },
+  "461b14fbeb0b27d5ef88024287f6289d": {
+    "title": "Warning message wording matches specified requirement",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163282"
+  },
+  "c27db5650ed7aac2c5b33f22a1f82e35": {
+    "title": "Validate Acceptance of Double or float or alphanumeric Format Input Data",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163457"
+  },
+  "5c46802c132bbf5c2f056d3775f95f2e": {
+    "title": "Validate Data Precision Difference Between Float and Double",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163462"
+  },
+  "e06d7389cd0a4621aec3b0f14fef284f": {
+    "title": "Verify Sonic Scope workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163470"
+  },
+  "5b5942a6d9d258782e5a2e9d7cafaba0": {
+    "title": "Verify workflow launch via workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163471"
+  },
+  "8f23c190c9fab8690d24fc9043140524": {
+    "title": "Verify running Sonic Scope workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163473"
+  },
+  "48852a610e0340421905a998f407db95": {
+    "title": "Verify Sonic Vision workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163485"
+  },
+  "616df482392737ff3ebf51ec381dbe5f": {
+    "title": "Verify running Sonic Vision workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163487"
+  },
+  "7b2e4d3d564a9d0cdc083c3d2448720c": {
+    "title": "Verify Array Sonic workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163650"
+  },
+  "3aa743819ed46aa4ba6f16e1f0c42a2f": {
+    "title": "Verify running Array Sonic workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163652"
+  },
+  "9e28296021f316b3379b9ebd3ba56400": {
+    "title": "Verify BAT workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163654"
+  },
+  "8da789dfd71a89d998b93441ed76afbe": {
+    "title": "Verify running BAT workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163656"
+  },
+  "f21755073191c50004b477d98c503003": {
+    "title": "Verify DSI Cross Dipole workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163658"
+  },
+  "8af11b692e0138e0e142245e08e89897": {
+    "title": "Verify running DSI Cross Dipole workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163660"
+  },
+  "e63c51ef2c4273de32156a68ff6ba961": {
+    "title": "Verify Sonic Scanner Cross dipole workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163712"
+  },
+  "f4da22a4b2c7e9b1c54c99e31cbf4cca": {
+    "title": "Verify running Sonic Scanner Cross dipole workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163714"
+  },
+  "f8d87626f97ee66558e2735fffec59ce": {
+    "title": "Verify XMAC Cross dipole workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163716"
+  },
+  "e73fcc2556b67f117916b83c5ffdd6b1": {
+    "title": "Verify running XMAC Cross dipole workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163718"
+  },
+  "177cf63cda9ce2b8c98cded7d7ff98f9": {
+    "title": "Verify XBAT workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163720"
+  },
+  "0304b1b7a451a5b8780e6ef5afaf0ba4": {
+    "title": "Verify running XBAT workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163722"
+  },
+  "fe696e3ed7b88d6bb47be5cffe933f43": {
+    "title": "lets",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163776"
+  },
+  "4a11b6c2cc02f2b5f01ffb4ebf9e997f": {
+    "title": "lets try to get the case",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163777"
+  },
+  "80c8f37b5430eabfb02b20b8714df212": {
+    "title": "DSI workstep for saving the output variable in the properties window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163947"
+  },
+  "4ad4540df12f32746cd09d1edb467153": {
+    "title": "Verify Sound Track workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163853"
+  },
+  "9d4c6206c789f870b9fdd2fef4433a5e": {
+    "title": "Verify running Sound Track workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163855"
+  },
+  "da8368c56043308c96dc5172f9bf722a": {
+    "title": "Sonic Scanner workstep for saving the output variable in the properties window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163949"
+  },
+  "706fe0cb6f3758100cbc85ee7c58731c": {
+    "title": "Verify XMACII workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163990"
+  },
+  "c585c8e4413cbac62d95f04219e7653b": {
+    "title": "Verify running XMACII workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163992"
+  },
+  "13abdb0228195ccc2bbd3e38a157ac1f": {
+    "title": "XMACII workstep for saving the output variable in the properties window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163993"
+  },
+  "246a5a9d0bd37b83213030011d304868": {
+    "title": "Verify Wave Sonic workflow is available under Acoustic module in Techlog",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163996"
+  },
+  "dbbe5a1e18b273434f6dfbad853697ef": {
+    "title": "Verify running Wave Sonic workflow from workflow manager",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163998"
+  },
+  "ebed3a707344446c34bba6084670eb6d": {
+    "title": "Wave Sonic workstep for saving the output variable in the properties window",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "163999"
+  },
+  "b4260e49564bc0d4b22dbf759e581aee": {
+    "title": "Verify the wave signal range and can zoom up to 25",
+    "project_id": "Differentiating PP-GM Technology",
+    "test_case_id": "164160"
+  }
+}
